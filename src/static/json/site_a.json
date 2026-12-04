@@ -3755,7 +3755,23 @@
                 "upgrade_requirement": 1,
                 "words": ["network", "kind", "glad"]
             },
-            null,
+            {
+                "id": "1119a",
+                "image_table_indices": [null, null, null],
+                "level": 11,
+                "media_file": "F001.STR[0]",
+                "name": "Dc1001",
+                "position": 19,
+                "protocol_lines": ["authorized_il", "active_file:lv", "ftp/tl.S_server"],
+                "required_final_video_viewcount": 0,
+                "site": "A",
+                "title": "DATA of CLN01",
+                "triggers_final_video": 0,
+                "type": 4,
+                "unlocked_by": null,
+                "upgrade_requirement": 0,
+                "words": ["electric wire", "sky", "recognition"]
+            },
             {
                 "id": "1120a",
                 "image_table_indices": [199, 327, 104],
